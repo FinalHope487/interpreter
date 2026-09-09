@@ -43,3 +43,8 @@ g++ p4.cpp -o p4.exe
 ```bash
 ./p4.exe < inputs/p4-01.txt
 ```
+
+## Notes for Project 4 (p4 筆記)
+
+這兩份直譯器完成於 114-2 學期，先做好 OurC 才做好 OurScheme。
+已知問題：OurC 採用 Recursive Descent Parser 並在解析語意後直接執行（未建立 AST 或產生中間碼），遞迴深度、尾遞迴優化與陣列邊界檢查未做完整處理，運算子的語意錯誤（應透過 += 實作 + 不是當前的用 + 實作 +=），迴圈內重複生成大量 const 物件佔據 heap 空間並拖慢執行效能（應改為使用 static const）；後續製作的 OurScheme 完全採用 AST ，架構相對完整但也沒有做尾遞迴優化。

@@ -11,3 +11,4 @@ dummy.cpp
 test_system
 spec
 *.md
+*.o
